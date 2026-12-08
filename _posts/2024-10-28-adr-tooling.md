@@ -53,6 +53,10 @@ categories: [adr]
 
 - [adr-viewer](https://pypi.org/project/adr-viewer/) - renders ADRs in a web page
 
+## AI-assisted tools
+
+- [Decided](https://decisionrecords.app), a web app and Microsoft Teams app that guides a person or team through a decision (requirements, options, ranking) and drafts an ADR from the result for review. Exports Nygard-format Markdown. Free web version; Teams version is commercial.
+
 ## Tooling close to the code
 
 - [(Java) Embedded Architectural Decision Records](https://github.com/adr/e-adr#embedded-architectural-decision-records), which shows how a distributed AD log can be embedded in Java Code via ADR annotations.
