@@ -1,0 +1,51 @@
+---
+title: AI Assistance for ADRs
+toc: true
+categories: [adr]
+---
+
+> Generative AI is evolving fast. AI agents write, read, review ADRs these days. ADRs serve as [guides and sensors](https://martinfowler.com/articles/harness-engineering.html) in harnesses. Software factories are emerging.
+> Links to related resources that have been suggested by community members are listed here.
+> Note that a listing does not imply any evidence for successful and/or responsible use. It is neither a testimonial nor an endorsement!
+> Please evaluate the listed resources adequately yourself to judge a prompt, skill, guardrail, harnesses, ...[^1] before trying any list item out — accountability is not subject to automation.
+{: .prompt-info }
+
+## Prompts and Skills
+
+- [ADR Generator Agent](https://github.com/github/awesome-copilot/blob/main/agents/adr-generator.agent.md) and prompts for Co-Pilot, project: [Awesome GitHub Copilot](https://github.com/github/awesome-copilot)
+- [ADR Writer Agent](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/examples/agents/adr-writer.md) in [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/tree/main)
+- Example of an [ADR Review Prompt](https://zenodo.org/records/20830043) and corresponding LLM-based ADR Reviews as of June 2026
+
+## Semantic Anchors
+
+*Semantic Anchors are words — established terms like Clean Architecture, Cockburn Use Cases or MECE — that activate rich, well-defined concepts inside any modern LLM" (source: <https://llm-coding.github.io/Semantic-Anchors/>).
+
+- [MADR](https://llm-coding.github.io/Semantic-Anchors/anchor/madr)
+- [Nygard ADRs](https://llm-coding.github.io/Semantic-Anchors/anchor/adr-according-to-nygard)
+
+## Harnesses and Guardrails
+
+- ADR Guard, see [PR 114](https://github.com/adr/adr.github.io/pull/114)
+
+## ADR Management Tools
+
+- adr-kit (MIT) is an ADR toolkit aimed at AI coding agents, see [PR 110](https://github.com/adr/adr.github.io/pull/110)
+
+## Publications
+
+### Academia (Peer-Reviewed, Pre-Prints)
+
+- ["Using LLMs in Generating Design Rationale for Software Architecture Decisions"](https://arxiv.org/abs/2504.20781), ACM TOSEM
+- ["AI Assistance for Architectural Decision Making: Domain-Driven Context and Prompt Engineering"](https://alexandria.unisg.ch/entities/publication/5dfefd0e-90ec-4a6f-b28e-6219fee64350), IDEA-ARCH at ECSA 2026
+- ["What Will Remain Human in Software Architecture? A Focus Group Report"](https://arxiv.org/abs/2609.30334), EuroPLoP 2026 focus group report (preprint)
+- ["Artificial Intelligence for Software Engineering: From Probable to Provable"](https://cacm.acm.org/opinion/artificial-intelligence-for-software-engineering-from-probable-to-provable/)
+
+### Practice (White Papers, Blog Posts)
+
+- ["Attention Is the New Big-O: A Systems Design Approach to Prompt Engineering"](https://alexchesser.medium.com/attention-is-the-new-big-o-9c68e1ae9b27)
+- ["Spec-Driven Development with Semantic Anchors"](https://llm-coding.github.io/Semantic-Anchors/spec-driven-development)
+- ["Harness engineering for coding agent users"](https://martinfowler.com/articles/harness-engineering.html)
+
+To be continued...
+
+[^1]: please fill in a keyword of your choice
