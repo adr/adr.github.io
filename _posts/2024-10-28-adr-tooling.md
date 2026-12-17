@@ -56,6 +56,7 @@ categories: [adr]
 ## Tooling close to the code
 
 - [(Java) Embedded Architectural Decision Records](https://github.com/adr/e-adr#embedded-architectural-decision-records), which shows how a distributed AD log can be embedded in Java Code via ADR annotations.
+- [Selvedge](https://selvedge.sh/), a local MCP server and CLI for saving coding decisions, rejected approaches, and conditions for revisiting them against code entities. Its [offline Decision Lab](https://selvedge.sh/guides/evaluate-decision-memory/#try-the-offline-decision-lab) includes a plain decision-file baseline that does not require installing Selvedge.
 
 ## Tooling related to architecture management
 
