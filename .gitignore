@@ -1,27 +1,12 @@
-# Bundler cache
-.bundle
-vendor
-Gemfile.lock
+# MkDocs output
+site/
 
-# Jekyll cache
-.jekyll-cache
-.jekyll-metadata
-_site
-
-# RubyGems
-*.gem
-
-# NPM dependencies
-node_modules
-package-lock.json
+# Python
+.venv/
+__pycache__/
 
 # IDE configurations
 .idea
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
-!.vscode/tasks.json
-
-# Misc
-_sass/dist
-assets/js/dist

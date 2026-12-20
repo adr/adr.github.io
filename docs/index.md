@@ -1,8 +1,4 @@
----
-layout: default
-title: Architectural Decision Records (ADRs)
-toc: true
----
+# Architectural Decision Records (ADRs)
 
 ## Motivation and Definitions
 
