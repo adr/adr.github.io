@@ -1,0 +1,51 @@
+site_name: Architectural Decision Records
+site_description: >-
+  Homepage of the ADR GitHub organization: architectural decisions (ADs),
+  architectural decision records (ADRs), templates, practices, and tools.
+site_url: https://adr.github.io/
+repo_url: https://github.com/adr/adr.github.io
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  # No font service: Material falls back to the sans-serif system font.
+  font: false
+  features:
+    - navigation.top
+    - search.highlight
+    - toc.follow
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/mermaid-uml.js
+  - javascripts/header-home-link.js
+markdown_extensions:
+  - tables
+  - smarty
+  - toc:
+      permalink: true
+  - admonition
+  - footnotes
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+validation:
+  anchors: warn
+nav:
+  - Home: index.md
+  - ADR Templates: adr-templates.md
+  - AD Practices: ad-practices.md
+  - Decision Capturing Tools: adr-tooling.md

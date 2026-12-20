@@ -1,12 +1,9 @@
----
-title: Decision Capturing Tools
-toc: true
-categories: [adr]
----
+# Decision Capturing Tools
 
-> The following lists are rather inclusive and sorted alphabetically.
-> Please find out about the status and the maturity of the list entries for yourself by following the links.
-{: .prompt-info }
+!!! info
+
+    The following lists are rather inclusive and sorted alphabetically.
+    Please find out about the status and the maturity of the list entries for yourself by following the links.
 
 ## Tooling to create and maintain decision files
 
