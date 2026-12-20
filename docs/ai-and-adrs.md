@@ -28,6 +28,7 @@ Generative AI is evolving fast. AI agents write, read, review ADRs these days. A
 ## ADR Management Tools
 
 - [adr-kit](https://github.com/rvdbreemen/adr-kit), an ADR toolkit for AI coding agents, with native plugins for Claude Code CLI, OpenAI Codex CLI, and GitHub Copilot CLI on top of dependency-free Python 3.10+ command-line tools and an MCP server. Beyond authoring, it queries a generated index to inject only the ADRs relevant to the task at hand, interviews the author one question at a time until a proposed decision is ready for human acceptance, checks accepted decisions against the diff at commit and pull-request time, and flags decision drift and retirement candidates. Template options: MADR (default), Nygard, canonical (adr-kit's seven-section format), convertible between profiles.
+- [Persimyn](https://github.com/persimyn/persimyn-framework), working rules in an `AGENTS.md` that have an AI assistant (tested with Claude Code, ChatGPT and Gemini) notice a decision during ordinary work, offer to record it, and wait for a yes. Each record keeps who decided, the alternatives set aside, and what would reopen them, with only the reasons the person gave or agreed to. Covers product decisions as well as architecture. Template: its own Markdown format (a one-sentence decision line, *What We Decided*, *What This Replaces*), not MADR or Nygard.
 
 ## Publications
 
