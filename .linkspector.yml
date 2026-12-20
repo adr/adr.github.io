@@ -9,5 +9,7 @@ ignorePatterns:
   - pattern: '^https://(www|cacm)\.acm\.org/'
   # On 2026-12-20, the repository of the University of St. Gallen replied with 405 (Method Not Allowed).
   - pattern: '^https://alexandria\.unisg\.ch/'
+  # On 2026-12-20, IEEE Xplore replied to GitHub's runners with 418 (I'm a teapot).
+  - pattern: '^https://ieeexplore\.ieee\.org/'
   # Local preview URL in README.md
   - pattern: '^http://localhost'
