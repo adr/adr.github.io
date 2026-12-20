@@ -5,6 +5,8 @@ The following UML class diagram shows that many templates for ADR capturing exis
 ```mermaid
 ---
   config:
+    # Mermaid 12 lays out with ELK by default: right-angled edges that meet in one triangle.
+    layout: dagre
     class:
       hideEmptyMembersBox: true
     flowchart:

@@ -1,13 +1,14 @@
 # adr.github.io
 
 This is the source code of <https://adr.github.io>.
-It is built with [MkDocs](https://www.mkdocs.org/) and the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme.
-The pages are in [`docs/`](docs/), the navigation is in [`mkdocs.yml`](mkdocs.yml).
+It is built with [Zensical](https://zensical.org/) in its "classic" variant, which looks like [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
+Zensical reads the MkDocs configuration [`mkdocs.yml`](mkdocs.yml).
+The pages are in [`docs/`](docs/), the navigation is in `mkdocs.yml`.
 
 ## Development
 
-1. `pip install mkdocs-material==9.8.2`
-2. `mkdocs serve`
+1. `pip install -r requirements.txt`
+2. `zensical serve`
 3. Open web browser at <http://localhost:8000/>.
 
-`mkdocs build --strict` builds the site to `site/` as the [GitHub workflow](.github/workflows/pages-deploy.yml) does.
+`zensical build --strict` builds the site to `site/` as the [GitHub workflow](.github/workflows/pages-deploy.yml) does.

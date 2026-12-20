@@ -1,8 +1,7 @@
-// Material for MkDocs 9.8.2 themes Mermaid through mermaid.initialize({ themeCSS }).
-// Its rules for the arrowheads of class diagrams target "marker.class", but Mermaid 11 names them
-// "marker classDiagram": the hollow triangle of a UML generalization keeps Mermaid's dark gray
-// outline (#333), which is almost invisible in dark mode. This adds the missing rule to Material's
-// CSS: outline in the color of the lines, filled with the page background, so the triangle stays hollow.
+// Zensical themes Mermaid through mermaid.initialize({ themeCSS }). It fills the triangle of a UML generalization
+// (Mermaid: "marker extension classDiagram") with the background color of labels, which is light gray in dark mode:
+// the triangle looks filled, but UML requires a hollow triangle. This appends a rule to Zensical's CSS:
+// outline in the color of the lines, filled with the page background, so the triangle stays hollow.
 (function () {
   var rule =
     ".marker.extension.classDiagram path, .marker.extension.classDiagram polygon {" +

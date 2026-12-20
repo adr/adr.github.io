@@ -1,4 +1,4 @@
-// In the header of Material for MkDocs, only the logo leads to the homepage; the site name next to it is plain text.
+// In the header of Zensical (classic variant, as in Material for MkDocs), only the logo leads to the homepage; the site name next to it is plain text.
 // This makes the site name a link to the homepage as well. The page title that replaces it on scrolling stays text.
 document.addEventListener("DOMContentLoaded", function () {
   var logo = document.querySelector(".md-header .md-logo");

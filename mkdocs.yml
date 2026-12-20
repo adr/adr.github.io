@@ -7,6 +7,8 @@ repo_url: https://github.com/adr/adr.github.io
 edit_uri: edit/main/docs/
 theme:
   name: material
+  # Zensical: "classic" keeps the look of Material for MkDocs ("modern" is Zensical's new design).
+  variant: classic
   # No font service: Material falls back to the sans-serif system font.
   font: false
   features:
