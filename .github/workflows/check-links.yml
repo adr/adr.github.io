@@ -1,13 +1,15 @@
-name: Check external href links in the documentation
+name: Check links
 
 on:
   push:
     paths:
       - '.github/workflows/check-links.yml'
+      - '.linkspector.yml'
       - '**/*.md'
   pull_request:
     paths:
       - '.github/workflows/check-links.yml'
+      - '.linkspector.yml'
       - '**/*.md'
   schedule:
     # Run on the first of each month at 9:00 AM (See https://pubs.opengroup.org/onlinepubs/9699919799/utilities/crontab.html#tag_20_25_07)
@@ -15,25 +17,26 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: "${{ github.workflow }}-${{ github.head_ref }}"
+  group: "${{ github.workflow }}-${{ github.head_ref || github.ref }}"
   cancel-in-progress: true
 
+permissions:
+  contents: read
+  checks: write
+  pull-requests: write
+
 jobs:
-  lychee:
+  linkspector:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
         with:
           show-progress: 'false'
-      - name: Restore lychee cache
-        uses: actions/cache@v6
+      - name: Run linkspector
+        uses: umbrelladocs/action-linkspector@v1
         with:
-          path: .lycheecache
-          key: cache-lychee-${{ github.sha }}
-          restore-keys: cache-lychee-
-      - name: Link Checker
-        id: lychee
-        uses: lycheeverse/lychee-action@v2.9.0
-        with:
-          fail: true
-          args: --max-concurrency 1 --cache --no-progress --exclude-all-private './**/*.md'
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          # Pull requests: comment on the changed lines; otherwise: check all files
+          reporter: ${{ github.event_name == 'pull_request' && 'github-pr-review' || 'github-check' }}
+          filter_mode: ${{ github.event_name == 'pull_request' && 'added' || 'nofilter' }}
+          fail_level: any

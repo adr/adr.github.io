@@ -1,0 +1,13 @@
+# Configuration of https://github.com/UmbrellaDocs/linkspector
+dirs:
+  - .
+useGitIgnore: true
+ignorePatterns:
+  # On 2026-08-22, medium always replied with 403.
+  - pattern: '^https://([a-z0-9-]+\.)?medium\.com/'
+  # On 2026-08-22 and 2026-12-20, ACM blocked the request with 403.
+  - pattern: '^https://(www|cacm)\.acm\.org/'
+  # On 2026-12-20, the repository of the University of St. Gallen replied with 405 (Method Not Allowed).
+  - pattern: '^https://alexandria\.unisg\.ch/'
+  # Local preview URL in README.md
+  - pattern: '^http://localhost'
