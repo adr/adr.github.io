@@ -27,7 +27,7 @@ Generative AI is evolving fast. AI agents write, read, review ADRs these days. A
 
 ## ADR Management Tools
 
-- adr-kit (MIT) is an ADR toolkit aimed at AI coding agents, see [PR 110](https://github.com/adr/adr.github.io/pull/110)
+- [adr-kit](https://github.com/rvdbreemen/adr-kit), an ADR toolkit for AI coding agents, with native plugins for Claude Code CLI, OpenAI Codex CLI, and GitHub Copilot CLI on top of dependency-free Python 3.10+ command-line tools and an MCP server. Beyond authoring, it queries a generated index to inject only the ADRs relevant to the task at hand, interviews the author one question at a time until a proposed decision is ready for human acceptance, checks accepted decisions against the diff at commit and pull-request time, and flags decision drift and retirement candidates. Template options: MADR (default), Nygard, canonical (adr-kit's seven-section format), convertible between profiles.
 
 ## Publications
 
