@@ -1,0 +1,7 @@
+/* Material shows the site name above the navigation on the left. On wide screens it repeats the site name of the header
+   and does nothing on a click (feedback). The menu on small screens (the drawer) keeps it as its heading. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__title {
+    display: none;
+  }
+}
