@@ -49,3 +49,4 @@ nav:
   - ADR Templates: adr-templates.md
   - AD Practices: ad-practices.md
   - Decision Capturing Tools: adr-tooling.md
+  - AI Assistance for ADRs: ai-and-adrs.md

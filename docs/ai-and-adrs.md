@@ -1,15 +1,12 @@
----
-title: AI Assistance for ADRs
-toc: true
-categories: [adr]
----
+# AI Assistance for ADRs
 
 Generative AI is evolving fast. AI agents write, read, review ADRs these days. ADRs serve as [guides and sensors](https://martinfowler.com/articles/harness-engineering.html) in harnesses. Software factories are emerging. Links to related resources that have been suggested by community members are listed here.
- 
+
 > Note that a listing does not imply any evidence for successful and/or responsible use. It is neither a testimonial nor an endorsement!
 
-Please evaluate the listed resources adequately yourself to judge a prompt, skill, guardrail, harnesses, ...[^1] before trying any list item out — accountability is not subject to automation.
-{: .prompt-info }
+!!! info
+
+    Please evaluate the listed resources adequately yourself to judge a prompt, skill, guardrail, harnesses, ...[^1] before trying any list item out — accountability is not subject to automation.
 
 ## Prompts and Skills
 
@@ -49,4 +46,5 @@ Please evaluate the listed resources adequately yourself to judge a prompt, skil
 
 To be continued...
 
+<!-- markdownlint-disable-next-line MD053 -- the reference stands in the info admonition, which markdownlint reads as a code block -->
 [^1]: please fill in a keyword of your choice
