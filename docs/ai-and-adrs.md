@@ -24,6 +24,7 @@ Generative AI is evolving fast. AI agents write, read, review ADRs these days. A
 ## Harnesses and Guardrails
 
 - [ADR Guard](https://github.com/chohan-sarmad-ali/delivery-gates): GitHub Action that fails a pull request when watched code paths change without an architecture decision record being added or updated; template-agnostic, explicit waiver markers, no dependencies
+- [repository-standards](https://github.com/repository-standards/core): framework that keeps architecture and business decision records next to the code with specs; agent skills (Claude Code, portable SKILL.md) write the records as decisions are made, and CI checks refuse code changes that leave the spec behind; MIT
 
 ## ADR Management Tools
 
