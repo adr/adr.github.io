@@ -1,6 +1,6 @@
 # ADR Templates
 
-The following UML class diagram shows that many templates for ADR capturing exist, including (but not limited to) MADR, Nygardian ADRs, and Y-Statements:
+The following UML class diagram shows that many templates for ADR capturing exist, including (but not limited to) MADR, YADR, Nygardian ADRs, and Y-Statements:
 
 ```mermaid
 ---
@@ -17,7 +17,12 @@ classDiagram
   class ADR {
     <<abstract>>
   }
-  ADR <|-- MADR
+  class MADRMetamodel {
+    <<abstract>>
+  }
+  ADR <|-- MADRMetamodel
+  MADRMetamodel <|-- MADR
+  MADRMetamodel <|-- YADR
   ADR <|-- NygardADR
   ADR <|-- Y-Statement
   ADR <|-- OtherADRTemplate
@@ -30,6 +35,12 @@ MADR is about architectural decisions that *matter* ([`[ˈmæɾɚ]`](https://en.
 MADR provides a [full](https://github.com/adr/madr/blob/4.0.0/template/adr-template.md?plain=1) and a [minimal](https://github.com/adr/madr/blob/4.0.0/template/adr-template-minimal.md?plain=1) template, both of which now come in an annotated and a bare format. The rationale for this decision is documented in the [template decisions](https://github.com/adr/madr/tree/4.0.0/template#decisions).
 
 We think that the *considered options* with their pros and cons are crucial to understand the reasons for choosing a particular design. Therefore, the [Markdown Architectural Decision Records (MADR)](https://adr.github.io/madr/) project in this organization includes such tradeoff analysis information. It also suggests metadata such as decision makers and confirmation in addition to decision status.
+
+## YAML ADRs (YADR)
+
+[YADR](https://github.com/adr/yadr) shares its metamodel with MADR, but uses YAML instead of Markdown as its syntax. This makes the decision records easy to process and validate with tools.
+
+YADR provides a [full](https://github.com/adr/yadr/blob/main/templates/yadr-template-full.yaml) and a [bare](https://github.com/adr/yadr/blob/main/templates/yadr-template-bare.yaml) template, a [usage example](https://github.com/adr/yadr/blob/main/examples/use-yaml-as-adr-syntax.yaml), and a [JSON schema](https://github.com/adr/yadr/blob/main/schemas/yadr-schema.json) for validation. The repository also contains [YAML ports of other templates](https://github.com/adr/yadr/tree/main/templates/other-yaml-templates), namely Nygard ADR and Y-Statement.
 
 ## Nygard ADR
 
@@ -63,5 +74,3 @@ Numerous other ADR formats exist, many of which are also featured in [@joelparke
 The [template](http://www.iso-architecture.org/42010/templates/) for [ISO/IEC/IEEE 42010:2011](https://en.wikipedia.org/wiki/ISO/IEC_42010), the international standard for architecture descriptions of systems and software engineering, suggests nine information items for ADRs its Appendix A. It also identifies areas to consider when identifying key decisions.
 
 Where the templates above are prose-first, the [Decision Reasoning Format (DRF)](https://github.com/reasoning-formats/reasoning-formats) is schema-first: decisions are YAML documents validated against a JSON Schema, with the reasoning broken into named fields (constraints, objectives, assumptions, tensions, and the synthesis that resolves them) rather than free text. That makes the trade-off analysis queryable and lets a CI job reject a record that is internally inconsistent. A companion [Context Reasoning Format (CRF)](https://github.com/reasoning-formats/reasoning-formats/tree/main/crf) models organizational context - policies, systems, facts - as a graph that decisions reference, so a record can be checked against the constraints in force when it was made.
-
-Finally, there is a YAML-based variant of MADR: [YADR](https://github.com/adr/yadr).
