@@ -24,6 +24,7 @@ Generative AI is evolving fast. AI agents write, read, review ADRs these days. A
 ## Harnesses and Guardrails
 
 - [ADR Guard](https://github.com/chohan-sarmad-ali/delivery-gates): GitHub Action that fails a pull request when watched code paths change without an architecture decision record being added or updated; template-agnostic, explicit waiver markers, no dependencies
+- [Headwater](https://headwater.tools/): open-source (Apache-2.0) command-line check for the Markdown documentation in a git repository, decision records included. `headwater survey` needs no setup, writes nothing, and reports broken links and each record that says another record replaced it where the replacement does not say so. With front matter on each record, `headwater check` fails a commit when `supersedes` and `superseded_by` disagree, and `headwater generate` writes the index and the rule files (`AGENTS.md`, Claude Code rules) that a coding agent reads. Uses no language model.
 
 ## ADR Management Tools
 
