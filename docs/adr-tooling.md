@@ -10,6 +10,7 @@
 ### Any template
 
 - [ADG (Architectural Decision Guidance)](https://github.com/adr/ad-guidance-tool), a command-line tool written in Go for modeling, managing, and reusing architectural decisions in a lightweight and structured way. Template options: Nygard, MADR (basic), QOC.
+- [Architecture Toolkit](https://ranausman.dev/toolkit/adr/), a browser-based ADR generator with an [editable checkout example](https://ranausman.dev/toolkit/adr/#example), failure tests, review triggers and Markdown export.
 - [dotnet-adr](https://github.com/endjin/dotnet-adr) - A cross platform .NET Global Tool for creating and managing Architectural Decision Records (ADR).
 - [ReflectRally](https://reflectrally.com), a collaborative web-based application for creating, discussing and maintaining Architectural Decision Records with structured workflows, ownership and review processes.
 - [adr.zone](https://www.adr.zone), a web-based ADR generator with multi-format support (Nygard, MADR, Y-Statement, ISO/IEC/IEEE 42010-inspired), examples, and a simple API for generating Architecture Decision Records.
