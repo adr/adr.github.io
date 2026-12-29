@@ -1,3 +1,4 @@
+
 # Decision Capturing Tools
 
 !!! info
@@ -10,6 +11,7 @@
 ### Any template
 
 - [ADG (Architectural Decision Guidance)](https://github.com/adr/ad-guidance-tool), a command-line tool written in Go for modeling, managing, and reusing architectural decisions in a lightweight and structured way. Template options: Nygard, MADR (basic), QOC.
+- [ADR Guard](https://github.com/rodri-oliveira-dev/adr-guard) - A cross-platform .NET CLI for creating, validating, and indexing Architecture Decision Records. Supports built-in and custom templates, deterministic CI/CD validation, GitHub Actions, VS Code integration, and an MCP server.
 - [dotnet-adr](https://github.com/endjin/dotnet-adr) - A cross platform .NET Global Tool for creating and managing Architectural Decision Records (ADR).
 - [ReflectRally](https://reflectrally.com), a collaborative web-based application for creating, discussing and maintaining Architectural Decision Records with structured workflows, ownership and review processes.
 - [adr.zone](https://www.adr.zone), a web-based ADR generator with multi-format support (Nygard, MADR, Y-Statement, ISO/IEC/IEEE 42010-inspired), examples, and a simple API for generating Architecture Decision Records.
@@ -18,13 +20,14 @@
 
 | Name                                                                                                        | MADR Version                          | Comment                                                                                                                 |
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [adr-log](https://github.com/adr/adr-log?tab=readme-ov-file#adr-log-)                                       | 2.1.2                                 | CLI to keep an `index.md` file updated with all ADRs                                                                    |
-| [ADR Manager](https://adr.github.io/adr-manager/)                                                           | 2.1.2                                 | Web-based UI connecting to GitHub to directly edit ADRs in a form-based way                                             |
-| [ADR Manager VS Code Extension](https://github.com/adr/vscode-adr-manager)                                  | 2.1.2                                 | Visual Studio Code (VS Code) extension                                                                                  |
-| [Backstage ADR plugin](https://github.com/backstage/community-plugins/tree/main/workspaces/adr/plugins/adr) | 2.1.2 and 3.x                         | plugin to explore and search ADRs within a backstage based developer portal. Search at scale across multiple orgs/repos |
-| [Hugo Markdown ADR Tools](https://github.com/butonic/adr-tools)                                             | 2.1.2.                                | CLI to create and update ADRs                                                                                           |
-| [Log4brains](https://github.com/thomvaill/log4brains)                                                       | 2.1.2 without numbers in the filename | Supports both nice rendering of ADRs and creation of ADRs in a command line.                                            |
-| [pyadr](https://github.com/opinionated-digital-center/pyadr)                                                | 2.1.2                                 | CLI to help with an ADR process lifecycle (proposal/acceptance/rejection/deprecation/superseding)                       |
+| [ADR Guard](https://github.com/rodri-oliveira-dev/adr-guard)                                                   | 4.0                                   | CLI for creating, validating, and indexing MADR documents, with CI/CD validation and VS Code integration.                 |
+| [adr-log](https://github.com/adr/adr-log?tab=readme-ov-file#adr-log-)                                          | 2.1.2                                 | CLI to keep an `index.md` file updated with all ADRs                                                                      |
+| [ADR Manager](https://adr.github.io/adr-manager/)                                                            | 2.1.2                                 | Web-based UI connecting to GitHub to directly edit ADRs in a form-based way                                                |
+| [ADR Manager VS Code Extension](https://github.com/adr/vscode-adr-manager)                                    | 2.1.2                                 | Visual Studio Code (VS Code) extension                                                                                   |
+| [Backstage ADR plugin](https://github.com/backstage/community-plugins/tree/main/workspaces/adr/plugins/adr)    | 2.1.2 and 3.x                         | plugin to explore and search ADRs within a backstage based developer portal. Search at scale across multiple orgs/repos |
+| [Hugo Markdown ADR Tools](https://github.com/butonic/adr-tools)                                              | 2.1.2.                                | CLI to create and update ADRs                                                                                            |
+| [Log4brains](https://github.com/thomvaill/log4brains)                                                         | 2.1.2 without numbers in the filename | Supports both nice rendering of ADRs and creation of ADRs in a command line.                                             |
+| [pyadr](https://github.com/opinionated-digital-center/pyadr)                                                  | 2.1.2                                 | CLI to help with an ADR process lifecycle (proposal/acceptance/rejection/deprecation/superseding)                        |
 
 ### Nygard template
 
